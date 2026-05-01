@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Hollow Canticle Emblem</title>
+  <desc id="desc">Bell, absent choir, and resonance motif.</desc>
+  <defs>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c9b8ff"/>
+      <stop offset=".52" stop-color="#9a87c9"/>
+      <stop offset="1" stop-color="#32254f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe7a4"/>
+      <stop offset="1" stop-color="#8f6624"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="9" stdDeviation="9" flood-color="#000000" flood-opacity=".55"/>
+    </filter>
+  </defs>
+  <rect width="256" height="256" rx="36" fill="#08070c"/>
+  <circle cx="128" cy="128" r="99" fill="#12101a" stroke="url(#gold)" stroke-width="4" filter="url(#shadow)"/>
+  <circle cx="128" cy="128" r="76" fill="#160f23" stroke="url(#violet)" stroke-width="3"/>
+  <path d="M88 162h80c-14-19-15-38-15-66 0-19-11-34-25-34s-25 15-25 34c0 28-1 47-15 66z" fill="url(#violet)" stroke="#efe7d2" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M111 60c0-10 7-18 17-18s17 8 17 18" fill="none" stroke="#d4a843" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="128" cy="171" r="13" fill="#08070c" stroke="#d4a843" stroke-width="5"/>
+  <path d="M66 91c-15 23-15 51 0 74M190 91c15 23 15 51 0 74" fill="none" stroke="#9a87c9" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+  <path d="M84 196c25-15 63-15 88 0" fill="none" stroke="#efe7d2" stroke-width="4" stroke-linecap="round" opacity=".58"/>
+  <path d="M103 112h50" stroke="#08070c" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+</svg>

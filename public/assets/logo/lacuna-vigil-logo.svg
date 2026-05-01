@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="title desc">
+  <title id="title">The Lacuna Chronicle</title>
+  <desc id="desc">Gothic title logo with a void orbit motif.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff2bd"/>
+      <stop offset=".42" stop-color="#d4a843"/>
+      <stop offset="1" stop-color="#7b5523"/>
+    </linearGradient>
+    <linearGradient id="crimson" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cf5368"/>
+      <stop offset="1" stop-color="#5c1024"/>
+    </linearGradient>
+    <filter id="shadow" x="-12%" y="-18%" width="124%" height="136%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#000000" flood-opacity=".65"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#d4a843" flood-opacity=".45"/>
+    </filter>
+    <pattern id="grain" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M0 9h46M11 0v46M0 31h46M32 0v46" stroke="#ffffff" stroke-opacity=".035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="260" fill="none"/>
+  <g filter="url(#shadow)">
+    <path d="M96 69h244l19-22h182l19 22h244" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M96 191h244l19 22h182l19-22h244" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M450 30c42 0 77 18 96 48-31-17-62-24-96-24s-65 7-96 24c19-30 54-48 96-48z" fill="#08070c" stroke="url(#gold)" stroke-width="3"/>
+    <circle cx="450" cy="70" r="29" fill="#08070c" stroke="url(#crimson)" stroke-width="7"/>
+    <circle cx="450" cy="70" r="13" fill="#050409"/>
+    <path d="M405 70c28-16 62-16 90 0" fill="none" stroke="#9a87c9" stroke-width="3" opacity=".8"/>
+    <path d="M406 70c28 16 61 16 88 0" fill="none" stroke="#6078d6" stroke-width="3" opacity=".75"/>
+    <text x="450" y="139" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="58" fill="#efe7d2">THE LACUNA</text>
+    <text x="450" y="189" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" fill="url(#gold)">CHRONICLE</text>
+    <path d="M186 154h528" stroke="#d4a843" stroke-width="1.5" opacity=".45"/>
+    <path d="M213 226c155-29 319-29 474 0" fill="none" stroke="#e8e2d0" stroke-width="1.5" opacity=".28"/>
+    <rect x="122" y="88" width="656" height="118" fill="url(#grain)" opacity=".5"/>
+  </g>
+</svg>
